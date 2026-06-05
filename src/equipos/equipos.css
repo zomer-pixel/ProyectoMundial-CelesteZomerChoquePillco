@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+.titulo-poppins {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+.grupo-titulo {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.lista-poppins {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  list-style: none;
+  padding-left: 0;
+}
+
+.equipo-card {
+  border: 3px solid #fff;   /* borde más grueso */
+  border-radius: 15px;      /* esquinas redondeadas */
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.equipo-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.equipo-detalle {
+  margin-top: 20px;
+  padding: 20px;
+  border: 3px solid #ffd700;
+  border-radius: 15px;
+  background-color: rgba(255,255,255,0.9);
+  font-family: "Poppins", sans-serif;
+}

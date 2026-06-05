@@ -1,0 +1,63 @@
+:root {
+  --color-azul: #0033a0;
+  --color-rojo: #d50000;
+  --color-verde: #008000;
+  --color-dorado: #ffd700;
+  --color-blanco: #ffffff;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Kavoon&family=Poppins:wght@400;500;600&family=Slackey&display=swap');
+
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+}
+
+.slackey-regular {
+  font-family: "Slackey", cursive;
+  font-weight: 400;
+  font-style: normal;
+  text-align: left; /* 👈 alinea a la izquierda */
+}
+
+
+.kavoon-regular {
+  font-family: "Kavoon", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2, h3, h4, h5 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+}
+
+
+
+.navbar {
+  margin-bottom: 20px;
+}
+
+.nav-link.active {
+  color: #ffd700 !important; /* dorado para el enlace activo */
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400; /* por defecto normal */
+}
+
+h1, h2, h3 {
+  font-weight: 600; /* semi-bold para títulos */
+}
+
+.navbar-brand {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+
+.nav-link {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500; /* medium para enlaces */
+}
